@@ -1,9 +1,9 @@
 {
   "sample": false,
-  "updated_at": "2026-11-28T17:17:45-07:00",
+  "updated_at": "2026-11-29T17:15:32-07:00",
   "month": "2026-11",
   "days_in_month": 30,
-  "day_of_month": 28,
+  "day_of_month": 29,
   "total_budget": 3000.28,
   "categories": [
     {"name": "Grocery/Pet/etc Store", "budget": 596.36, "spent": 452.02},
