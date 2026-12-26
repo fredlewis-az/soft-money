@@ -1,15 +1,15 @@
 {
   "sample": false,
-  "updated_at": "2026-12-24T17:16:39-07:00",
+  "updated_at": "2026-12-25T17:10:24-07:00",
   "month": "2026-12",
   "days_in_month": 31,
-  "day_of_month": 24,
+  "day_of_month": 25,
   "total_budget": 0,
   "categories": [
     {"name": "Grocery/Pet/etc Store", "budget": 0, "spent": 725.66},
     {"name": "Costco", "budget": 0, "spent": 764.37},
-    {"name": "Fun", "budget": 0, "spent": 394.88},
-    {"name": "Personal Care", "budget": 0, "spent": 205.09},
+    {"name": "Fun", "budget": 0, "spent": 448.85},
+    {"name": "Personal Care", "budget": 0, "spent": 305.09},
     {"name": "Shopping buffer", "budget": 0, "spent": 101.42},
     {"name": "Farmer's Market/Other", "budget": 0, "spent": 0}
   ],
