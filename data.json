@@ -1,20 +1,20 @@
 {
   "sample": false,
-  "updated_at": "2026-12-28T17:13:50-07:00",
+  "updated_at": "2026-12-29T17:19:43-07:00",
   "month": "2026-12",
   "days_in_month": 31,
-  "day_of_month": 28,
+  "day_of_month": 29,
   "total_budget": 0,
   "categories": [
-    {"name": "Grocery/Pet/etc Store", "budget": 0, "spent": 725.66},
-    {"name": "Costco", "budget": 0, "spent": 764.37},
+    {"name": "Grocery/Pet/etc Store", "budget": 0, "spent": 859.5},
+    {"name": "Costco", "budget": 0, "spent": 867.49},
     {"name": "Fun", "budget": 0, "spent": 448.85},
     {"name": "Personal Care", "budget": 0, "spent": 305.09},
-    {"name": "Shopping buffer", "budget": 0, "spent": 101.42},
+    {"name": "Shopping buffer", "budget": 0, "spent": 117.68},
     {"name": "Farmer's Market/Other", "budget": 0, "spent": 0}
   ],
   "pockets": [
     {"name": "Krystal", "funded": 0, "spent": 0},
-    {"name": "Fred", "funded": 0, "spent": 28}
+    {"name": "Fred", "funded": 0, "spent": 271.31}
   ]
 }
